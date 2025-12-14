@@ -1,0 +1,146 @@
+/* @theme my-dark */
+
+@import 'gaia';
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&display=swap');
+
+:root{
+  --bg: #0b1220;
+  --panel: #0f1a2e;
+  --text: #e6edf3;
+  --muted: #a8b3c2;
+  --accent: #33d6c8;
+  --accent2: #8fb6ff;
+  --border: #22324b;
+}
+
+section {
+  font-family: 'Comfortaa', system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 26px;
+  line-height: 1.28;
+  padding: 44px 56px;
+}
+
+h1, h2, h3 {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+h1 { font-size: 58px; }
+h2 { font-size: 40px; }
+h3 { font-size: 32px; }
+
+section.lead {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+section.lead h1 { margin-bottom: 10px; }
+
+a { color: var(--accent2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+table {
+  width: 100%;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+
+  background: var(--panel) !important;
+  color: var(--text) !important;
+
+  border: 1px solid var(--border) !important;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 18px;
+}
+
+th, td {
+  padding: 10px 10px;
+  vertical-align: top;
+
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+thead th {
+  background: rgba(51,214,200,0.14) !important;
+  color: var(--accent) !important;
+  border-bottom: 2px solid rgba(51,214,200,0.55) !important;
+}
+
+tbody td {
+  background: rgba(255,255,255,0.03) !important;
+}
+
+tbody tr:nth-child(even) td {
+  background: rgba(255,255,255,0.05) !important;
+}
+
+/* Цитаты / акцентные блоки */
+blockquote {
+  background: rgba(51,214,200,0.10);
+  border-left: 10px solid rgba(51,214,200,0.85);
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: var(--text);
+}
+
+/* Код */
+code, pre {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+pre { padding: 14px 16px; }
+
+/* Выделения */
+strong { color: var(--accent); }
+em { color: var(--muted); }
+
+/* Служебные классы */
+section.small { font-size: 22px; }
+section.small table { font-size: 16px; }
+section.tiny  { font-size: 18px; }
+.muted { color: var(--muted); }
+
+.badge{
+  display:inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cols {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+}
+.col {
+  flex: 1;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border, #e6edf2);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.col h3 {
+  margin: 0 0 10px 0;
+  font-size: 26px;
+}
+.col ul {
+  margin: 0;
+  padding-left: 22px;
+}
+.col li { margin: 6px 0; }
+
+.col.good h3 { color: var(--accent, #006064); }
+.col.bad  h3 { color: var(--accent2, #8fb6ff); }
+
+.accent-green { color: #2ecc71; font-weight: 700; }
+.accent-yellow { color: #f1c40f !important; font-weight: 700; }
+.accent-red    { color: #e74c3c !important; font-weight: 700; }

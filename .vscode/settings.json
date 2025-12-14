@@ -1,0 +1,6 @@
+{
+  "markdown.marp.themes": [
+    "./themes/my-light.css",
+    "./themes/my-dark.css"
+  ]
+}
